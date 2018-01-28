@@ -14,11 +14,16 @@ Welcome to the razor_imu_9dof wiki!
   * `cd ..`
   * `catkin_make`
 ## Install Arduino firmware
-1. Installing an Arduino Library
+1. (**Tools > Board > Boards Manager…**), then find an entry for **Arduino SAMD Boards (32-bits ARM Cortex-M0+)**   **1.6.12**
+2. (**File > Preferences**). Then find the Additional Board Manager URLs text box, and paste the below link in:
+`https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json`
+3. **Board Manager** menu. You should be able to find a new entry for **SparkFun SAMD Boards**.  **1.3.2**
+
+4. Installing an Arduino Library
 use an updated version of SparkFun_MPU-9250-DMP_Arduino_Library from https://github.com/lebarsfa/SparkFun_MPU-9250-DMP_Arduino_Library
 "Sketch" → "Manage Libraries…" → "Add .ZIP Library"  
 1. Open src/Razor_AHRS/Razor_AHRS.ino
-2. Select your hardware here by uncommenting the right line in src/Razor_AHRS/Razor_AHRS.ino, e.g.
+3. Select your hardware here by uncommenting the right line in src/Razor_AHRS/Razor_AHRS.ino, e.g.
 
 // HARDWARE OPTIONS
 /*****************************************************************/
@@ -88,4 +93,3 @@ Send #on
 > `roslaunch razor_imu_9dof razor-pub-diags.launch`
 * 3D visualization only:
 > `roslaunch razor_imu_9dof razor-display.launch`
-
