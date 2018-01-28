@@ -76,3 +76,16 @@ Processing/Razor_AHRS_test/Razor_AHRS_test.pde
 ### Calibrating the gyroscope:
 sending the string #oc
 Send #on
+## Configure
+`roscd razor_imu_9dof/config`
+`cp razor.yaml my_razor.yaml`
+## Launch
+* Publisher and 3D visualization:
+`roslaunch razor_imu_9dof razor-pub-and-display.launch`
+* Publisher only:
+`roslaunch razor_imu_9dof razor-pub.launch`
+* Publisher only with diagnostics:
+`roslaunch razor_imu_9dof razor-pub-diags.launch`
+* 3D visualization only:
+`roslaunch razor_imu_9dof razor-display.launch`
+
