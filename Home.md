@@ -13,6 +13,22 @@ Welcome to the razor_imu_9dof wiki!
   * 如果已經先clone至自己的GitHub  `git clone https://github.com/josephchen5/razor_imu_9dof.git`
   * `cd ..`
   * `catkin_make`
+## Install Arduino firmware
+1. Open src/Razor_AHRS/Razor_AHRS.ino
+2. Select your hardware here by uncommenting the right line in src/Razor_AHRS/Razor_AHRS.ino, e.g.
+
+***
+// HARDWARE OPTIONS
+/*****************************************************************/
+// Select your hardware here by uncommenting one line!
+//#define HW__VERSION_CODE 10125 // SparkFun "9DOF Razor IMU" version "SEN-10125" (HMC5843 magnetometer)
+//#define HW__VERSION_CODE 10736 // SparkFun "9DOF Razor IMU" version "SEN-10736" (HMC5883L magnetometer)
+#define HW__VERSION_CODE 14001 // SparkFun "9DoF Razor IMU M0" version "SEN-14001"
+//#define HW__VERSION_CODE 10183 // SparkFun "9DOF Sensor Stick" version "SEN-10183" (HMC5843 magnetometer)
+//#define HW__VERSION_CODE 10321 // SparkFun "9DOF Sensor Stick" version "SEN-10321" (HMC5843 magnetometer)
+//#define HW__VERSION_CODE 10724 // SparkFun "9DOF Sensor Stick" version "SEN-10724" (HMC5883L magnetometer)
+***
+
 
 ## Sensor calibration Razor-AHRS Tutorial 
 > https://github.com/Razor-AHRS/razor-9dof-ahrs/wiki/Tutorial
