@@ -4,6 +4,18 @@ Welcome to the razor_imu_9dof wiki!
 * `sudo cp razor_imu_9dof.rules /etc/udev/rules.d`   " razor_imu_9dof "
 *  // serial port baud rate Razor_AHRS.ino #define OUTPUT__BAUD_RATE 57600
 
+## Install and Configure ROS Package
+1. Install dependencies:
+`sudo apt-get install python-visual`
+2. Download code:
+`cd ~/catkin_ws/src/`
+
+
+
+
+$ git clone https://github.com/KristofRobot/razor_imu_9dof.git $ cd .. $ catkin_make
+
+
 ## Sensor calibration Razor-AHRS Tutorial 
 > https://github.com/Razor-AHRS/razor-9dof-ahrs/wiki/Tutorial
 
