@@ -14,6 +14,9 @@ Welcome to the razor_imu_9dof wiki!
   * `cd ..`
   * `catkin_make`
 ## Install Arduino firmware
+1. Installing an Arduino Library
+use an updated version of SparkFun_MPU-9250-DMP_Arduino_Library from https://github.com/lebarsfa/SparkFun_MPU-9250-DMP_Arduino_Library
+"Sketch" → "Manage Libraries…" → "Add .ZIP Library"  
 1. Open src/Razor_AHRS/Razor_AHRS.ino
 2. Select your hardware here by uncommenting the right line in src/Razor_AHRS/Razor_AHRS.ino, e.g.
 
@@ -26,6 +29,16 @@ Welcome to the razor_imu_9dof wiki!
 //#define HW__VERSION_CODE 10183 // SparkFun "9DOF Sensor Stick" version "SEN-10183" (HMC5843 magnetometer)
 //#define HW__VERSION_CODE 10321 // SparkFun "9DOF Sensor Stick" version "SEN-10321" (HMC5843 magnetometer)
 //#define HW__VERSION_CODE 10724 // SparkFun "9DOF Sensor Stick" version "SEN-10724" (HMC5883L magnetometer)
+當Arduino產生錯誤訊息時
+可以試試  `sudo chmod a+rw /dev/ttyACM0` 應該就會燒錄成功了
+
+using Processing.
+in Processing:
+* 範例 `cd ~/Documents/processing-3.3.6` and run it: `./processing`
+
+
+File open
+Processing/Razor_AHRS_test/Razor_AHRS_test.pde
 
 
 ## Sensor calibration Razor-AHRS Tutorial 
@@ -53,4 +66,13 @@ Welcome to the razor_imu_9dof wiki!
 * `cd processing-xxxx`
 * and run it:`./processing`
 * 範例 `cd ~/Documents/processing-3.3.6` and run it: `./processing`
-3. 
+3. 幫Processin 安裝 ejml lib
+下載  https://code.google.com/archive/p/efficient-java-matrix-library/downloads
+下載 ejml-0.24.jar
+改檔名 ejml-0.24.jar " → "EJML.jar"
+放到 Processin Libraries
+"sketchbook" → "libraries" → "EJML" → "library"→ "EJML.jar" 
+
+### Calibrating the gyroscope:
+sending the string #oc
+Send #on
