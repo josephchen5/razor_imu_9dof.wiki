@@ -17,7 +17,6 @@ Welcome to the razor_imu_9dof wiki!
 1. Open src/Razor_AHRS/Razor_AHRS.ino
 2. Select your hardware here by uncommenting the right line in src/Razor_AHRS/Razor_AHRS.ino, e.g.
 
-***
 // HARDWARE OPTIONS
 /*****************************************************************/
 // Select your hardware here by uncommenting one line!
@@ -27,7 +26,6 @@ Welcome to the razor_imu_9dof wiki!
 //#define HW__VERSION_CODE 10183 // SparkFun "9DOF Sensor Stick" version "SEN-10183" (HMC5843 magnetometer)
 //#define HW__VERSION_CODE 10321 // SparkFun "9DOF Sensor Stick" version "SEN-10321" (HMC5843 magnetometer)
 //#define HW__VERSION_CODE 10724 // SparkFun "9DOF Sensor Stick" version "SEN-10724" (HMC5883L magnetometer)
-***
 
 
 ## Sensor calibration Razor-AHRS Tutorial 
