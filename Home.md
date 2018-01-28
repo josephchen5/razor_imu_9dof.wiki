@@ -8,13 +8,11 @@ Welcome to the razor_imu_9dof wiki!
 1. Install dependencies:
 `sudo apt-get install python-visual`
 2. Download code:
-`cd ~/catkin_ws/src/`
-
-
-
-
-$ git clone https://github.com/KristofRobot/razor_imu_9dof.git $ cd .. $ catkin_make
-
+  * `cd ~/catkin_ws/src/`
+  * `git clone https://github.com/KristofRobot/razor_imu_9dof.git`
+  * 如果已經先clone至自己的GitHub  `git clone https://github.com/josephchen5/razor_imu_9dof.git`
+  * `cd ..`
+  * `catkin_make`
 
 ## Sensor calibration Razor-AHRS Tutorial 
 > https://github.com/Razor-AHRS/razor-9dof-ahrs/wiki/Tutorial
