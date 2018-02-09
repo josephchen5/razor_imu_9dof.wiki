@@ -1,8 +1,12 @@
 Welcome to the razor_imu_9dof wiki!
 
 * `ls -l /dev|grep ttyACM` 
+* `sudo chmod a+rw /dev/ttyACM0`
 * `sudo cp razor_imu_9dof.rules /etc/udev/rules.d`   " razor_imu_9dof "
 *  // serial port baud rate Razor_AHRS.ino #define OUTPUT__BAUD_RATE 57600
+### Processing 3.3.6 程式修改
+* 原來 String portName = Serial.list()[SERIAL_PORT_NUM];
+* 修改為 String portName = "/dev/ttyUSB2";
 
 ## Install and Configure ROS Package
 1. Install dependencies:
