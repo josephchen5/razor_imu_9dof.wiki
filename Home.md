@@ -132,6 +132,6 @@ magn_ellipsoid_transform: [[0.913161, 0.0116277, 0.00383255], [0.0116277, 0.9249
 imu_yaw_calibration: 0.0
 
 ### gyroscope
-gyro_average_offset_x: 41.46
-gyro_average_offset_y: 66.0
-gyro_average_offset_z: 14.0
+gyro_average_offset_x: 41.85
+gyro_average_offset_y: 56.59
+gyro_average_offset_z: -3.55
