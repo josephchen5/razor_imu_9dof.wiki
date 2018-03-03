@@ -28,7 +28,7 @@ use an updated version of SparkFun_MPU-9250-DMP_Arduino_Library from https://git
 "Sketch" → "Manage Libraries…" → "Add .ZIP Library"  
 1. Open src/Razor_AHRS/Razor_AHRS.ino
 3. Select your hardware here by uncommenting the right line in src/Razor_AHRS/Razor_AHRS.ino, e.g.
-
+4. 使用SEN-10736 時選擇 "Arduino Pro or Pro Mini" and select "ATMega 328 (3.3V, 8Mhz)"
 // HARDWARE OPTIONS
 /*****************************************************************/
 // Select your hardware here by uncommenting one line!
@@ -38,11 +38,10 @@ use an updated version of SparkFun_MPU-9250-DMP_Arduino_Library from https://git
 //#define HW__VERSION_CODE 10183 // SparkFun "9DOF Sensor Stick" version "SEN-10183" (HMC5843 magnetometer)
 //#define HW__VERSION_CODE 10321 // SparkFun "9DOF Sensor Stick" version "SEN-10321" (HMC5843 magnetometer)
 //#define HW__VERSION_CODE 10724 // SparkFun "9DOF Sensor Stick" version "SEN-10724" (HMC5883L magnetometer)
-當Arduino產生錯誤訊息時
-可以試試  `sudo chmod a+rw /dev/ttyACM0` 應該就會燒錄成功了
+* 當Arduino產生錯誤訊息時可以試試  `sudo chmod a+rw /dev/ttyACM0` 應該就會燒錄成功了
 
-using Processing.
-in Processing:
+## using Processing.
+* in Processing:
 * 範例 `cd ~/Documents/processing-3.3.6` and run it: `./processing`
 
 
